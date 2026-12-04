@@ -1,4 +1,5 @@
 # Green light
+@@||google-analytics.com^$important
 @@||dreport.meituan.net^$important
 @@||catfront.dianping.com^$important
 @@||wetelemetry.weixin.qq.com^$important
