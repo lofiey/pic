@@ -1,4 +1,5 @@
 # Green light
+@@||pepsico.com.cn^$important
 @@||google-analytics.com^$important
 @@||dreport.meituan.net^$important
 @@||catfront.dianping.com^$important
