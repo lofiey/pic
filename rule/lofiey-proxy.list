@@ -10,6 +10,20 @@ IP-CIDR,153.61.224.0/22, proxy
 IP-CIDR,160.79.104.0/21, proxy
 IP-CIDR,153.61.208.0/20, proxy
 IP-CIDR,162.62.125.251/21, proxy
+# binance
+DOMAIN-SUFFIX,ss2.us, proxy
+DOMAIN-SUFFIX,binance.info, proxy
+DOMAIN-SUFFIX,qa1fdg.net, proxy
+DOMAIN-SUFFIX,forter.com, proxy
+DOMAIN-SUFFIX,saasexch.com, proxy
+DOMAIN-SUFFIX,binance.com, proxy
+DOMAIN-SUFFIX,bscdnweb.com, proxy
+DOMAIN-SUFFIX,fastly-edge.com, proxy
+DOMAIN-SUFFIX,online-metrix.net, proxy
+DOMAIN-SUFFIX,walletconnect.com, proxy
+DOMAIN-SUFFIX,walletconnect.org, proxy
+DOMAIN-SUFFIX,amazontrust.com, proxy
+DOMAIN-SUFFIX,bnbstatic.com, proxy
 # OpenAI ASNs
 IP-ASN, 401518, proxy
 IP-ASN, 401864, proxy
