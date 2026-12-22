@@ -541,8 +541,6 @@ DOMAIN-SUFFIX,ttvnw.net, proxy
 DOMAIN-SUFFIX,twitch.tv, proxy
 DOMAIN-SUFFIX,twitchcdn.net, proxy
 DOMAIN-SUFFIX,twitch-ext.rootonline.de, proxy
-
-# (Music)
 # > Deezer
 USER-AGENT,Deezer*, proxy
 DOMAIN-SUFFIX,deezer.com, proxy
@@ -985,6 +983,7 @@ IP-ASN,59930,Telegram
 IP-ASN,62014,Telegram
 IP-ASN,62041,Telegram
 # apple push 
+DOMAIN,identity.apple.com, proxy
 host-suffix, push.apple.com, proxy
 host-suffix, push-apple.com.akadns.net, proxy
 ip-cidr, 17.249.0.0/16, proxy
