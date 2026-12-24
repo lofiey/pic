@@ -70,14 +70,24 @@ DOMAIN-SUFFIX,featuregates.org, proxy
 DOMAIN-SUFFIX,statsigapi.net, proxy
 DOMAIN-SUFFIX,cdn.usefathom.com, proxy
 DOMAIN-SUFFIX,hexagon-analytics.com, proxy
-DOMAIN-SUFFIX,claudemcpclient.com, proxy
-DOMAIN-SUFFIX,claude.app, proxy
-DOMAIN-SUFFIX,claude.new, proxy
-DOMAIN-SUFFIX,claude.site, proxy
-DOMAIN-SUFFIX,claudepages.dev, proxy
+DOMAIN-SUFFIX,claude.ai, proxy
 DOMAIN-SUFFIX,ant.dev, proxy
+DOMAIN-SUFFIX,clau.de, proxy
+DOMAIN-SUFFIX,claude.app, proxy
+DOMAIN-SUFFIX,claude.com, proxy
+DOMAIN-SUFFIX,claude.new, proxy
+DOMAIN-SUFFIX,claude.dev, proxy
+DOMAIN-SUFFIX,claude.site, proxy
 DOMAIN-SUFFIX,antspace.dev, proxy
 DOMAIN-SUFFIX,anthropic.team, proxy
+DOMAIN-SUFFIX,anthropic.com, proxy
+DOMAIN-SUFFIX,claudepages.dev, proxy
+DOMAIN-SUFFIX,claudestudio.com, proxy
+DOMAIN-SUFFIX,chatbotclaude.com, proxy
+DOMAIN-SUFFIX,claudeacademy.com, proxy
+DOMAIN-SUFFIX,claudemcpclient.com, proxy
+DOMAIN-SUFFIX,claudeusercontent.com, proxy
+DOMAIN-SUFFIX,claudemcpcontent.com, proxy
 DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net, proxy
 DOMAIN-SUFFIX,anthropic.com.cdn.cloudflare.net, proxy
 DOMAIN-KEYWORD,claude, proxy
@@ -92,14 +102,13 @@ DOMAIN-SUFFIX,stripe.com, PROXY
 DOMAIN-SUFFIX,stripe.network, PROXY
 DOMAIN-SUFFIX,stripecdn.com, PROXY
 DOMAIN-SUFFIX,challenges.cloudflare.com, PROXY
-HOST-SUFFIX, claudeusercontent.com, PROXY
-HOST-SUFFIX, claudemcpcontent.com,PROXY
 HOST-SUFFIX, sentry.io, PROXY
 HOST-SUFFIX, segment.io, PROXY
 HOST-SUFFIX, intercom.io, PROXY
 HOST-SUFFIX, siftscience.com, PROXY
 HOST-SUFFIX, intercomcdn.com, PROXY
 HOST-SUFFIX, intercomassets.com, PROXY
+DOMAIN-SUFFIX,intercom-messenger.com, PROXY
 HOST-SUFFIX, githubassets.com, PROXY
 HOST-SUFFIX, allinfa.com, PROXY
 HOST-SUFFIX, xns.one, PROXY
