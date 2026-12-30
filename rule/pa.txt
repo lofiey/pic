@@ -1,4 +1,6 @@
 # Green light
+@@||beacon.sina.com.cn^$important
+@@||wxgateway.com^$important
 @@||pepsico.com.cn^$important
 @@||google-analytics.com^$important
 @@||dreport.meituan.net^$important
