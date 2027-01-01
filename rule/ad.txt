@@ -1,4 +1,8 @@
 # Boom AD
+||sift.com^$important
+||siftscience.com^$important
+||hexagon-cdn.com^$important
+||hexagon-analytics.com^$important
 0.0.0.0 dns.weixin.qq.com^$important
 0.0.0.0 paydns.wechat.com^$important
 0.0.0.0 dns.weixin.qq.com.cn^$important
