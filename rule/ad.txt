@@ -1,4 +1,7 @@
 # Boom AD
+0.0.0.0 sift.opentable.com^$important
+0.0.0.0 siftjs.razorpay.com^$important
+0.0.0.0 fpsb.hopper.com^$important
 ||sift.opentable.com^$important
 ||siftjs.razorpay.com^$important
 ||fpsb.hopper.com^$important
