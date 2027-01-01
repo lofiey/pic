@@ -1,4 +1,7 @@
 # Boom AD
+||sift.opentable.com^$important
+||siftjs.razorpay.com^$important
+||fpsb.hopper.com^$important
 ||sift.com^$important
 ||siftscience.com^$important
 ||hexagon-cdn.com^$important
