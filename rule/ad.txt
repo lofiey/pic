@@ -1,9 +1,5 @@
 # Boom AD
-0.0.0.0 claude.ai^$important
-0.0.0.0 api.anthropic.com^$important
 0.0.0.0 platform.claude.com^$important
-||claude.ai^$important
-||api.anthropic.com^$important
 ||platform.claude.com^$important
 0.0.0.0 sift.opentable.com^$important
 0.0.0.0 siftjs.razorpay.com^$important
